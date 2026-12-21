@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="244" viewBox="0 0 1024 244" role="img" aria-labelledby="title">
-  <title id="title">Bekbolat Umenov — Data Analyst | AI Solutions &amp; Data Products</title>
+  <title id="title">Bekbolat Umenov — Product Data Analyst | AI Solutions &amp; Data Products</title>
   <rect width="1024" height="244" fill="#102d2e"/>
   <g>
     <g fill="#84c5ad"><defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="0.9" fill="#84c5ad"/></pattern></defs><rect x="574" y="0" width="450" height="244" fill="url(#grid)" opacity=".25"/></g>
@@ -65,9 +65,9 @@
   <g font-family="Arial, Helvetica, sans-serif" fill="#f4f2e4">
     <text x="49" y="49" fill="#b7cfbf" font-size="14" letter-spacing="2.6">ASTANA, KAZAKHSTAN  ·  UTC+5</text>
     <text x="46" y="117" font-family="Georgia, 'Times New Roman', serif" font-size="65" fill="#fff8e7" letter-spacing="-2.5">Bekbolat Umenov</text>
-    <text x="49" y="166" font-size="24" font-weight="bold">Data Analyst</text>
-    <text x="237" y="166" font-size="23">AI Solutions &amp; Data Products</text>
-    <path d="M217 146 v24" stroke="#f3b484" stroke-width="2"/>
+    <text x="49" y="166" font-size="21" font-weight="bold">Product Data Analyst</text>
+    <text x="297" y="166" font-size="20">AI Solutions &amp; Data Products</text>
+    <path d="M278 148 v21" stroke="#f3b484" stroke-width="2"/>
     <path d="M49 202 h56" stroke="#f3b484" stroke-width="3"/>
   </g>
 </svg>

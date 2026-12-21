@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 620px)" srcset="./assets/intro-mobile.svg">
-  <img src="./assets/intro.svg" width="100%" alt="Bekbolat Umenov — Data Analyst | AI Solutions &amp; Data Products. Astana, Kazakhstan (UTC+5).">
+  <img src="./assets/intro.svg" width="100%" alt="Bekbolat Umenov — Product Data Analyst | AI Solutions &amp; Data Products. Astana, Kazakhstan (UTC+5).">
 </picture>
 
 <p align="center">
