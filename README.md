@@ -5,8 +5,8 @@
 
 <p align="center">
   <a href="https://bekbolatumenov.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/main/cv/Bekbolat_Umenov_CV_EN.pdf">English CV ↓</a> &nbsp; · &nbsp;
-  <a href="https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/main/cv/Bekbolat_Umenov_CV_RU.pdf">Резюме ↓</a> &nbsp; · &nbsp;
+  <a href="https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/publish/cv/Bekbolat_Umenov_CV_EN.pdf">English CV ↓</a> &nbsp; · &nbsp;
+  <a href="https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/publish/cv/Bekbolat_Umenov_CV_RU.pdf">Резюме ↓</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/bekbolat-umenov">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:bekbolat.umenov@gmail.com">Email</a>
 </p>
@@ -39,6 +39,6 @@ Open to remote work worldwide and relocation with visa sponsorship.
 
 В [эксперименте с тарифами](https://bekbolatumenov.github.io/?lang=ru#pricing) я предложил пять фиксированных цен. При самой низкой цене конверсия в покупку недельного или месячного тарифа за 14 дней выросла с 5,1% до 9,9%. Перед тем как рекомендовать цену команде, я проверил повторные оплаты.
 
-[Портфолио](https://bekbolatumenov.github.io/?lang=ru) · [Резюме на русском (PDF)](https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/main/cv/Bekbolat_Umenov_CV_RU.pdf)
+[Портфолио](https://bekbolatumenov.github.io/?lang=ru) · [Резюме на русском (PDF)](https://github.com/bekbolatumenov/bekbolatumenov.github.io/raw/refs/heads/publish/cv/Bekbolat_Umenov_CV_RU.pdf)
 
 </details>
